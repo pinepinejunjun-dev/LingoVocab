@@ -1,0 +1,7 @@
+{
+  "name": "LingoAI - Smart Language Learning",
+  "description": "An AI-powered language learning app that extracts vocabulary from your favorite content and uses it to drive personalized scenario-based conversations.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
